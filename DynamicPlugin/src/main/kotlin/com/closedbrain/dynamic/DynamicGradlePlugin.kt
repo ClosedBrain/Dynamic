@@ -15,7 +15,7 @@ class DynamicGradlePlugin : KotlinCompilerPluginSupportPlugin {
 
         target.dependencies.add(
             "implementation",
-            "com.closedbrain:Dynamic:1.0.0"
+            "com.closedbrain:dynamic:1.0.0"
         )
     }
 

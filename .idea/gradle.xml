@@ -9,6 +9,8 @@
         <option name="modules">
           <set>
             <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/DynamicLib" />
+            <option value="$PROJECT_DIR$/DynamicPlugin" />
           </set>
         </option>
       </GradleProjectSettings>
